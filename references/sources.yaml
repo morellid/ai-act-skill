@@ -169,8 +169,8 @@ sources:
       systems placed on the market before 2 August 2026, which have
       until 2 December 2026 (see `digital-omnibus-ai-2026`).
       Point 154: content generated before 2 August 2026 need not be
-      marked or labelled retroactively, but text generated before and
-      published on or after that date must be labelled.
+      marked or labelled retroactively, but assess text first published on or after that date under the
+      public-interest trigger and exceptions of Art. 50(4), second subparagraph.
       Companion Commission guidelines cross-referenced in the text:
         - prohibited practices, C(2025) 5052 final
         - definition of an AI system, C(2025) 5053 final
@@ -270,11 +270,16 @@ sources:
     type: regulation-eu
     url: https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
     alt_url: https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai
-    accessed: 2026-08-09
-    sha256: null
+    download_urls:
+      - https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf
+      - https://op.europa.eu/o/opportal-service/download-handler?identifier=b459c07f-86fb-11f1-bf5e-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=
+    accessed: 2026-12-06
+    sha256: 0bea4d808256b08275777949ba9cb3c70b7d02e4ebb3ac9b205671b1f552d386
     license: public-domain-eu-law
-    binary_path: null
-    excerpt_paths: []
+    binary_path: not_in_repo/digital-omnibus-ai-2026-en.pdf
+    excerpt_paths:
+      - references/extracts/ai-act-art-111-113-application.md
+      - references/extracts/ai-act-art-5-prohibited.md
     status: in-force
     notes: |
       IN FORCE. Published in the Official Journal on 24 July 2026 and
@@ -291,35 +296,17 @@ sources:
         - Signature: 8 July 2026
         - OJ publication: 24 July 2026 / entry into force: 27 July 2026
       Substantive content:
-        - Chapter III high-risk application dates deferred:
-            * 2 December 2027 — stand-alone high-risk AI systems
-                                (Annex III)
-            * 2 August 2028  — high-risk AI systems embedded as safety
-                                components in Annex I products
-        - ARTICLE 50 WAS NOT DEFERRED. Article 50 transparency applies
-          from 2 August 2026 as originally enacted. The only relief is
-          a targeted grandfathering of the Article 50(2) marking and
-          detection obligations for generative AI systems placed on
-          the market or put into service before 2 August 2026, which
-          have a transitional period until 2 December 2026. Systems
-          that are partly interactive and partly generative benefit
-          only as regards the Art. 50(2) marking; the Art. 50(1)
-          disclosure duty applies from 2 August 2026. Confirmed by the
-          Commission's Article 50 guidelines, C(2026) 5054 final,
-          points 2 and 153 — see `ec-art50-transparency-guidelines`.
-        - NEW Article 5 prohibition: AI systems that generate or
-          manipulate sexual / intimate images, video or audio
-          resembling an identifiable real person without that person's
-          consent ("nudifier apps"), and AI systems generating child
-          sexual abuse material. Applicable from 2 December 2026.
-          Exception: AI systems with effective safety measures
-          preventing users from creating such content. Reported to be
-          inserted as new points in Article 5(1) with a new Article
-          5(1a) splitting provider and deployer duties; the exact
-          point lettering has not been verified against the OJ text
-          (see the caveat below) — cite "the new Article 5
-          prohibition introduced by Reg. (EU) 2026/1744" rather than a
-          specific sub-letter.
+        - Art. 111(4): providers of generative systems placed on the market
+          before 2 August 2026 had until 2 December 2026 to comply with
+          Art. 50(2). Putting a system into service alone is not the trigger.
+          No general postponement of Article 50 or its 50(1) disclosure duty.
+        - Art. 113, third paragraph, point (c): Chapter III, Sections 1–3,
+          except Art. 6(5), apply from 2 December 2027 for Art. 6(2)/Annex III
+          and 2 August 2028 for Art. 6(1)/Annex I.
+        - Art. 5(1)(ba), (bb) and Art. 5(1a), (1b) apply from 2 December
+          2026. Safeguards are relevant to foreseeable and reproducible
+          outcomes, not a defence for an intended-purpose system. Art. 5(1b)
+          concerns (ba) only. See Article 1(7), OJ p. 18.
         - Narrowed "safety component" definition in Art. 3(14)
           (excludes assistive or performance-optimising AI from
           Annex I high-risk).
@@ -337,22 +324,11 @@ sources:
           average daily worldwide turnover.
         - National regulatory sandboxes deadline moved to
           2 August 2027.
-      Article 4 (AI literacy) and the pre-existing Article 5
-      prohibitions — in force since 2 February 2025 — and Chapter V
-      GPAI obligations — in force since 2 August 2025 — are NOT
-      affected.
-      VERIFICATION STATUS (2026-08-09): the OJ text was retrieved via
-      https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744
-      and the new Article 5(1) points (ba) and (bb) are quoted verbatim
-      in `references/extracts/ai-act-art-5-prohibited.md`; Art. 5(1a)
-      and 5(1b) are close paraphrases from the same retrieval. The HTML
-      rendition truncated mid-Article 63, so the **exact wording of the
-      amended Article 113** could not be read in full: the dates above
-      are grounded on Commission pages on digital-strategy.ec.europa.eu
-      and on the adopted Article 50 guidelines C(2026) 5054 final
-      (points 2 and 153). Before relying on the amended Art. 113 wording
-      verbatim, re-verify against the ELI URL above and add a textual
-      extract under `references/extracts/`.
+      The original application dates for AI literacy, the original Article 5
+      prohibitions and Chapter V are unchanged; Article 4 itself was amended
+      (Article 1(5), OJ p. 16).
+      Verified against the English OJ PDF: p. 16 (Article 1(5)), p. 18 (Article 1(7)) and
+      p. 35 (Article 1(39)–(40)). SHA256 refers to that PDF, not the HTML.
       Tracked by:
         - Commission press release IP/26/1024 (7 May 2026):
           https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1024

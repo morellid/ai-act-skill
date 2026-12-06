@@ -13,7 +13,7 @@ It is not application code. There are no tests to run, no build to perform, no p
 The skill is structured around six tasks routed by [`SKILL.md`](SKILL.md):
 
 - `tasks/classify-system.md` — classify an AI system / model under the AI Act
-- `tasks/check-prohibited-practices.md` — Article 5 (eight prohibited practices)
+- `tasks/check-prohibited-practices.md` — Article 5 (including points (ba) and (bb))
 - `tasks/check-high-risk-provider.md` — Articles 8–22
 - `tasks/check-deployer-obligations.md` — Articles 26–27 (incl. FRIA)
 - `tasks/check-gpai-provider.md` — Articles 51–55 (incl. systemic risk threshold)
@@ -83,15 +83,15 @@ The AI Act has phased application. Dates below are per Article 113 **as amended 
 - **2 August 2025** — GPAI obligations (Chapter V), penalties, governance in force
 - **2 August 2026** — **Article 50 transparency in force**, plus the remaining general provisions
 - **2 December 2026** — new Art. 5(1)(ba) and (bb) prohibitions on NCII / CSAM generation; end of the Art. 50(2) transitional period for pre-existing generative systems
-- **2 December 2027** — high-risk Annex III stand-alone systems (Chapter III)
-- **2 August 2028** — high-risk AI embedded as safety components in Annex I products
+- **2 December 2027** — Chapter III Sections 1–3, except Art. 6(5), for Art. 6(2)/Annex III systems
+- **2 August 2028** — the same sections for Art. 6(1)/Annex I systems
 
 ### In force: Digital Omnibus on AI — Regulation (EU) 2026/1744
 
 Adopted by Parliament on 16 June 2026, approved by Council on 29 June 2026, signed 8 July 2026, published in the OJ on 24 July 2026, **in force since 27 July 2026**. It:
 
 - defers **stand-alone high-risk AI systems (Annex III)** to **2 December 2027**
-- defers **high-risk AI systems embedded as safety components in Annex I products** to **2 August 2028**
+- defers **Art. 6(1)/Annex I high-risk systems** to **2 August 2028**
 - adds **Article 5(1) points (ba) and (bb)** prohibiting AI systems generating non-consensual intimate imagery ("nudifier apps") and CSAM, applicable from **2 December 2026**. Article 5(1a) limits the placing-on-the-market limb to systems whose **intended purpose** is such generation (safeguards irrelevant) or where it is a **reasonably foreseeable and reproducible outcome** absent reasonable and adequate safeguards; the use limb bites only where the deployer uses the system **for that purpose**
 - narrows the "safety component" definition in Art. 3(14) (excludes assistive and performance-optimising AI from Annex I high-risk classification)
 - extends SME simplifications to small mid-cap enterprises (SMCs)
@@ -99,7 +99,7 @@ Adopted by Parliament on 16 June 2026, approved by Council on 29 June 2026, sign
 - centralises GPAI enforcement in the EU AI Office, with periodic penalty payments up to 5% of average daily worldwide turnover
 - moves the national regulatory sandbox deadline to 2 August 2027
 
-**It did NOT defer Article 50.** Article 50 transparency has applied since **2 August 2026**. The sole relief is a transitional period until **2 December 2026** for the Art. 50(2) marking and detection duty, and only for generative AI systems placed on the market or put into service before 2 August 2026; Art. 50(1) disclosure applies from 2 August 2026 with no transitional period (Commission Guidelines C(2026) 5054 final, points 2 and 153). Any text in this repository that presents Article 50 as delayed to December 2027 is a compliance-critical error and must be corrected.
+**It did NOT defer Article 50.** Article 50 transparency has applied since **2 August 2026**. Providers of generative systems **placed on the market** before 2 August 2026 had until **2 December 2026** for Art. 50(2) marking and detection, not for Art. 50(1) disclosure ([binding Art. 111(4)](references/extracts/ai-act-art-111-113-application.md)). Any text in this repository that presents Article 50 as delayed to December 2027 is a compliance-critical error and must be corrected.
 
 The 2 February 2025 (prohibitions, AI literacy) and 2 August 2025 (GPAI, penalties, governance) dates are **not** affected by the Omnibus.
 

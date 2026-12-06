@@ -2,7 +2,7 @@
 
 Verify whether an AI system or its outputs trigger transparency obligations under Article 50 of Regulation (EU) 2024/1689, **in force since 2 August 2026**.
 
-> **Article 50 is live and enforceable.** Regulation (EU) 2026/1744 (Digital Omnibus on AI, in force 27 July 2026) deferred only the Chapter III high-risk dates. It did **not** defer Article 50. The single transitional relief: generative AI systems placed on the market or put into service **before 2 August 2026** have until **2 December 2026** to comply with the Art. 50(2) marking and detection duty. Systems that are partly interactive and partly generative benefit from that relief only for the Art. 50(2) marking — their Art. 50(1) disclosure duty applied from 2 August 2026. Content generated before 2 August 2026 needs no retroactive marking, but text generated before and **published on or after** that date must be labelled (Guidelines points 153-154).
+> **Article 50 is live and enforceable.** Article 50 applies from 2 August 2026. Under [Art. 111(4)](../references/extracts/ai-act-art-111-113-application.md), providers of generative systems placed on the market before then had until 2 December 2026 for Art. 50(2) marking only. Mere putting into service was not an alternative; Art. 50(1) disclosure was not postponed. Earlier content does not need retroactive marking. For text first published on or after 2 August, assess the Art. 50(4), second subparagraph public-interest publication trigger and its exceptions, not just its date (§154).
 
 Article 50 applies to certain AI systems regardless of risk classification, in addition to any other obligations. A system that is "minimal risk" can still be subject to Article 50 transparency.
 
@@ -34,7 +34,7 @@ For each of Article 50's four blocks, determine: trigger? addressee (provider or
 
 **Before running the blocks — horizontal points (Guidelines Section 2):**
 
-- **The blocks apply cumulatively** (§8). A system generating images inside a conversation triggers 50(1) **and** 50(2) for the provider; if it can produce deep fakes or public-interest text, its deployer additionally owes 50(4). One operator can be provider **and** deployer at once (§15).
+- **The blocks apply cumulatively** (§8). A system generating images inside a conversation triggers 50(1) **and** 50(2) for the provider; its deployer must separately assess 50(4) if it actually generates/manipulates a deep fake or publishes generated/manipulated text to inform the public on a matter of public interest, subject to the applicable exceptions. One operator can be provider **and** deployer at once (§15).
 - **Provider or deployer?** Putting an in-house system into service under your own name makes you a provider; so does modifying another provider's generative system and releasing it under your own name (§11). A deployer has authority over the **decision to deploy** and the **manner of use** — technical control is not needed (§12). Employees are not separate deployers; the legal person is. A company that merely commissions an agency, without deciding how AI is used, is not a deployer (§14). Hosting services, platforms and broadcasters that only disseminate third-party AI content are **not** deployers (§16-17).
 - **Extraterritorial reach**: third-country providers are caught where the **output is used in the Union**; third-country deployers where they **foresee** dissemination in the Union (§10, §13).
 - **Exclusions (§18-24)**: purely personal non-professional use removes only the **deployer** duties in 50(3) and 50(4) — the provider's 50(2) marking still applies. Scientific R&D and pre-market testing are out, but **testing in real-world conditions is not**. **Free and open-source AI systems in scope of Article 50 are not exempt**; free/open-source *components* that are not themselves an AI system are outside Article 50.
@@ -234,7 +234,7 @@ This Article 50 check is a support tool. Implementation choices for transparency
 | AI translation of a document | 50(2) exempt as standard editing (§89-93); an AI **summary** of the same document is not |
 | Internal AI assistant for AI-literate staff | 50(1) triggered but the 'obvious' exception is available (§44) |
 | Consumer AI companion app | 50(1) applies; 'obvious' unavailable, and periodic reminders are expected (§40, §45) |
-| Generative system launched before 2 Aug 2026 | 50(1) already in force; 50(2) marking and detection due by 2 December 2026 |
+| Generative system placed on the market before 2 Aug 2026 | 50(1) already in force; 50(2) marking and detection due by 2 December 2026 |
 | B2B engineering-design generator, output confined internally | 50(2) marking and detection may be dispensed with (§87) if the three conditions are met |
 
 ## Limits of this task

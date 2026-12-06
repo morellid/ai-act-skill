@@ -2,7 +2,7 @@
 
 # AI Act classification — ShopAssist
 
-**Date**: 2026-04-25
+**Date**: 2026-12-06
 **Analysed system**: ShopAssist — LLM-powered customer-service chatbot for a B2C retailer
 
 ## Classification
@@ -30,6 +30,7 @@ Quick screen — none triggered:
 - 5(1)(f) emotion recognition workplace/education — no
 - 5(1)(g) biometric categorisation of sensitive attributes — no
 - 5(1)(h) real-time RBI in public spaces — no
+- 5(1)(ba)/(bb): no evidence of the prohibited purpose, output capability with inadequate safeguards, or prohibited use in the described retail workflow.
 
 ### Step 3 — High-risk analysis (Art. 6 + Annex III)
 
@@ -55,7 +56,7 @@ Quick screen — none triggered:
 ### Step 5 — Article 50 transparency triggers
 
 - **50(1) — direct interaction with natural persons**: **TRIGGERED**. ShopAssist is a chatbot for customers. ExampleRetail (as provider of ShopAssist) must ensure users are informed they are interacting with an AI. The "obvious from a reasonably well-informed person" exception is risky for retail contexts where users may believe they are texting a human agent — disclose explicitly.
-- 50(2) — synthetic content output: borderline. ShopAssist generates text replies. If those replies are short customer-service exchanges, the practical interpretation is that the disclosure under 50(1) doubles as the indication that the content is AI-generated; large-scale synthetic content (e.g., AI-written long-form articles) would clearly trigger 50(2). Track the AI Office code-of-practice for marking standards (Art. 50(7)).
+- **50(2) — synthetic content:** assess the generated customer-facing replies, not the length of the conversation. For substantive AI-generated text, machine-readable marking and detectability are separate from the 50(1) chat notice. Returning an existing order number or presenting unchanged catalogue data is different (Commission Guidelines §§56, 64–68). Verify what each output path actually generates.
 - 50(3) — emotion recognition / biometric categorisation: not triggered.
 - 50(4) — deep fakes / AI-generated public-interest text: not triggered.
 
@@ -64,9 +65,10 @@ Quick screen — none triggered:
 | Obligation block | Applies from | Status |
 |---|---|---|
 | Prohibitions (Art. 5(1)(a)-(h)), AI literacy (Art. 4) | 2 February 2025 | In force |
+| Art. 5(1)(ba)/(bb) and 5(1a)/(1b) | 2 December 2026 | In force |
 | GPAI obligations (relevant to the upstream model provider) | 2 August 2025 | In force |
 | **Article 50 transparency** | **2 August 2026** | **In force** |
-| Art. 50(2) marking and detection, if ShopAssist was placed on the market before 2 Aug 2026 | 2 December 2026 | Transitional period running |
+| Art. 50(2) marking and detection, if ShopAssist was placed on the market before 2 Aug 2026 | 2 December 2026 | Deadline passed; verify marking and detectability |
 | High-risk Annex III obligations (not applicable here) | 2 December 2027 | N/A |
 
 > Dates per Art. 113 as amended by Reg. (EU) 2026/1744. Article 50 was **not** deferred by the Digital Omnibus on AI.
@@ -82,7 +84,7 @@ Quick screen — none triggered:
 1. **First-message disclosure**: ShopAssist's first message to a user must include text such as "Hi, I'm ShopAssist — an AI assistant. I can help with products, orders, and returns; I'll connect you to a colleague for anything else."
 2. **Persistent indicator**: a small badge in the chat UI ("AI assistant") for the duration of the session.
 3. **Accessibility**: AI status disclosure must be perceivable (screen-reader compatible, not relying on colour alone).
-4. **Track**: AI Office code-of-practice for content marking under Art. 50(7); adopt machine-readable provenance markers for any AI-generated content beyond conversational text (e.g., AI-generated product descriptions or reviews — these would more clearly trigger 50(2)).
+4. **Marking and detection**: verify machine-readable marking and detectability for substantive generated replies with the upstream provider; the visible chat badge alone is not evidence of either.
 5. **AI literacy** (Art. 4): in force since 2 February 2025. Train staff who design, configure, or operate ShopAssist.
 6. **Documentation chain**: obtain and retain Annex XII documentation from the GPAI provider, including the public training-data summary (Art. 53(1)(d)).
 

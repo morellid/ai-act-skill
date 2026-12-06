@@ -1,0 +1,9 @@
+# Application dates: Articles 111 and 113
+
+Source: `digital-omnibus-ai-2026` in [sources.yaml](../sources.yaml). [English Official Journal PDF, p. 35](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=35), checked 2026-12-06. These are summaries of the amendments made by Article 1 of Regulation (EU) 2026/1744.
+
+- **Point 39(a) → Art. 111(2):** For pre-existing high-risk systems other than those covered by 111(1), placement on the market **or** putting into service before the relevant Chapter III application date matters. Significant design changes from that date trigger application; the Article 5 prohibitions are unaffected. Providers and deployers of high-risk systems intended for use by public authorities must take the necessary compliance steps by 2 August 2030.
+- **Point 39(b) → Art. 111(4):** Providers of systems generating synthetic audio, images, video or text, including general-purpose AI systems, had until **2 December 2026** for the **Art. 50(2)** duty only if the system was **placed on the market before 2 August 2026**. Unlike paragraph 2, this rule does not list putting into service as an alternative. It does not defer the rest of Article 50.
+- **Point 40(a) → Art. 113, third paragraph, (a):** Chapters I and II apply from 2 February 2025, except the new points (ba) and (bb) of Article 5(1) and paragraphs 5(1a) and (1b), which apply from **2 December 2026**.
+- **Point 40(b) → Art. 113, third paragraph, (c):** Only Chapter III **Sections 1–3, except Art. 6(5)**, follow this schedule: **2 December 2027** for systems classified under Art. 6(2)/Annex III; **2 August 2028** for systems classified under Art. 6(1)/Annex I. This is not a postponement of the entire chapter.
+- **Point 40(c) → Art. 113, third paragraph, (d):** Articles 102–110 apply from 27 July 2026.
