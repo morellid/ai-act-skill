@@ -15,9 +15,9 @@ Point references below (`§n`) are to the numbered points of the Guidelines.
 ## 0. Dates — the point that matters most
 
 - **Article 50 applies from 2 August 2026** (§2, §153). The Guidelines state this twice and were adopted on that basis. Article 50 was **not** delayed by the Digital Omnibus.
-- §153: the Omnibus "envisages a **targeted grandfathering rule only with regard to the marking and detection obligations under Article 50(2)** AI Act for generative AI systems placed on the market or put into service **before 2 August 2026**", giving those providers until **2 December 2026** to bring systems into conformity.
+- §153 describes an envisaged transition for marking and detection. Use the subsequently published **binding** [Art. 111(4)](ai-act-art-111-113-application.md): it names only systems **placed on the market** before 2 August 2026, not systems merely put into service. The Art. 50(2) deadline for those providers was 2 December 2026.
 - Systems that are partly interactive and partly generative benefit from the transitional period **only** for the Article 50(2) marking obligation; **Article 50(1) disclosure must be ensured as of 2 August 2026**.
-- §154: content generated or manipulated **before** 2 August 2026 does **not** need to be marked or labelled retroactively (same for public-interest texts published before that date). **But** text generated before 2 August 2026 and **published on or after** it must be labelled. Holders of pre-existing unlabelled deep fakes are encouraged, not required, to label them — no disproportionate effort (auditing content databases, modifying printed packaging) is expected.
+- §154: content generated or manipulated **before** 2 August 2026 does **not** need to be marked or labelled retroactively (same for public-interest texts published before that date). For text generated before 2 August 2026 but **published on or after** it, apply the public-interest publication trigger and exceptions of Art. 50(4), second subparagraph. Holders of pre-existing unlabelled deep fakes are encouraged, not required, to label them — no disproportionate effort (auditing content databases, modifying printed packaging) is expected.
 - §153 footnote 50: the Article 111(2) grandfathering for high-risk systems does **not** extend to Article 50 — high-risk and Article 50 obligations are cumulative.
 
 ---
@@ -26,7 +26,7 @@ Point references below (`§n`) are to the numbered points of the Guidelines.
 
 ### Cumulative application
 
-§8: the four obligations may apply **cumulatively to the same system**, engaging different actors. A system generating images inside a direct interaction triggers 50(1) **and** 50(2) for the provider; if it can also generate deep fakes or public-interest text, the deployer additionally owes 50(4).
+§8: the four obligations may apply **cumulatively to the same system**, engaging different actors. A system generating images inside a direct interaction triggers 50(1) **and** 50(2) for the provider; the deployer separately assesses 50(4) for actual deep fakes or text published to inform the public on matters of public interest, subject to the applicable exceptions.
 
 ### Who is a provider (§10-11)
 

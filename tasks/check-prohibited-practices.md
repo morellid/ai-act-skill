@@ -1,12 +1,12 @@
 # Task: Check prohibited practices (Article 5)
 
-Verify whether a system triggers any of the eight prohibited AI practices under Article 5 of Regulation (EU) 2024/1689. Prohibited practices have been **applicable since 2 February 2025**.
+Verify whether a system triggers any prohibited AI practice under Article 5 of Regulation (EU) 2024/1689. The original prohibitions apply from **2 February 2025**; points (ba) and (bb) from **2 December 2026**.
 
-> **Enacted, applicable 2 December 2026 — Regulation (EU) 2026/1744.** The Digital Omnibus on AI, in force since 27 July 2026, adds **two prohibitions** to Article 5(1): point **(ba)** on non-consensual intimate imagery of identifiable persons ("nudifier apps") and point **(bb)** on child sexual abuse material. A new Article 5(1a) sets out when each limb bites — for placing on the market, safeguards matter **only** where the prohibited output is a reasonably foreseeable outcome, **not** where it is the system's intended purpose. See the block on prohibitions 9 and 10 below. Applicable from **2 December 2026**: enacted law with a deferred application date, so the deadline is fixed, not conditional.
+> **Enacted, applicable 2 December 2026 — Regulation (EU) 2026/1744.** The Digital Omnibus on AI, in force since 27 July 2026, adds **two prohibitions** to Article 5(1): point **(ba)** on non-consensual intimate imagery of identifiable persons ("nudifier apps") and point **(bb)** on child sexual abuse material. A new Article 5(1a) sets out when each limb bites — for placing on the market, safeguards matter **only** where the prohibited output is a reasonably foreseeable outcome, **not** where it is the system's intended purpose. See the block on prohibitions 9 and 10 below. Apply both points from **2 December 2026**.
 
 ## Goal
 
-For each of the eight prohibitions, determine: **does the system fall within the prohibition?** If yes, the system cannot be lawfully placed on the market or put into service in the EU; the project must be stopped or fundamentally redesigned.
+For each of the ten prohibitions, determine: **does the system fall within the prohibition?** If yes, the system cannot be lawfully placed on the market or put into service in the EU; the project must be stopped or fundamentally redesigned.
 
 ## Inputs needed
 
@@ -25,7 +25,7 @@ Read first:
 
 ## Procedure
 
-For each of the eight prohibitions, work through the question grid below.
+For each of the ten prohibitions, work through the question grid below.
 
 ### Prohibition 1 — Subliminal, manipulative, or deceptive techniques (Art. 5(1)(a))
 
@@ -110,7 +110,7 @@ Real-time means: capture, comparison, and identification all without significant
 
 So: a "nudifier app" whose intended purpose is producing non-consensual intimate imagery is prohibited **even with filters bolted on**. Safeguards only take a general-purpose generative system out of the second limb.
 
-**Art. 5(1b) — carve-out**: manipulation that does **not increase the exposure of any depicted intimate parts** and does **not alter the nature of any depicted sexually explicit activities** does not constitute manipulation for these purposes.
+**Art. 5(1b) — carve-out for point (ba) only**: manipulation that does **not increase the exposure of any depicted intimate parts** and does **not alter the nature of any depicted sexually explicit activities** does not constitute manipulation for that point.
 
 Questions:
 - Is generating or manipulating such material the system's **intended purpose**, on any reading of its marketing, design or documented use cases? If yes, stop — no safeguard argument is available.
@@ -119,7 +119,7 @@ Questions:
 - For dual-use generative models distributed open-weight: are downstream safeguards documented and enforceable, or trivially bypassable? Bypassability goes to whether the outcome is "reproducible".
 - As deployer: is any actual use of the system directed at generating such material?
 
-Action now: flag the system, document the safeguards, and plan remediation against the **2 December 2026** deadline — the provision is enacted, so the deadline is fixed, not conditional. Do not treat the deferred applicability as a reason to skip Article 5 analysis of the existing eight prohibitions, several of which (notably 5(1)(a) deception and 5(1)(b) exploitation of vulnerabilities) may already be triggered by non-consensual deepfake products. Note also that a labelled deep fake is not thereby lawful: Article 50(4) transparency does not permit generating or disseminating unlawful content (Art. 50 Guidelines, point 129).
+For conduct from 2 December 2026, apply the prohibitions; if one is triggered, recommend stopping the prohibited conduct. Check the original Article 5 prohibitions separately. Note also that a labelled deep fake is not thereby lawful: Article 50(4) transparency does not permit generating or disseminating unlawful content (Art. 50 Guidelines, point 129).
 
 ## Output
 
@@ -144,10 +144,10 @@ Action now: flag the system, document the safeguards, and plan remediation again
 | 6 | Emotion recognition at workplace/education (Art. 5(1)(f)) | ... | ... |
 | 7 | Biometric categorisation inferring sensitive attributes (Art. 5(1)(g)) | ... | ... |
 | 8 | Real-time remote biometric ID in public spaces / law enforcement (Art. 5(1)(h)) | ... | ... |
-| 9* | Non-consensual intimate imagery (Art. 5(1)(ba)) | [No / Possibly / Yes — remediate before 2 Dec 2026] | [intended purpose? foreseeable-and-reproducible outcome without adequate safeguards? deployer using it for that purpose?] |
-| 10* | Child sexual abuse material (Art. 5(1)(bb)) | [No / Possibly / Yes — remediate before 2 Dec 2026] | [...] |
+| 9* | Non-consensual intimate imagery (Art. 5(1)(ba)) | [No / Possibly / Yes — stop prohibited conduct] | [intended purpose? foreseeable-and-reproducible outcome without adequate safeguards? deployer using it for that purpose?] |
+| 10* | Child sexual abuse material (Art. 5(1)(bb)) | [No / Possibly / Yes — stop prohibited conduct] | [...] |
 
-\* Points (ba) and (bb) were inserted by Regulation (EU) 2026/1744 (in force 27 July 2026) and **apply from 2 December 2026**. Settled law with a deferred application date, not a proposal: report as a fixed forward deadline. Apply the Article 5(1a) limb test — safeguards do not cure an intended-purpose system.
+\* Points (ba) and (bb) were inserted by Regulation (EU) 2026/1744 (in force 27 July 2026) and **apply from 2 December 2026**. Apply these prohibitions to assessments on or after that date. Apply the Article 5(1a) limb test — safeguards do not cure an intended-purpose system.
 
 ## Conclusion
 
@@ -170,6 +170,6 @@ Article 5 is the most stringent provision of the AI Act. Borderline cases must b
 
 ## Limits of this task
 
-- Lists the eight prohibitions and the standard exceptions; does not analyse Member State law transposing optional derogations (e.g., real-time RBI for law enforcement).
+- Lists the ten prohibitions and the standard exceptions; does not analyse Member State law transposing optional derogations (e.g., real-time RBI for law enforcement).
 - Cannot detect prohibitions buried in technical implementation that the user did not disclose.
 - Decisions on borderline cases require legal counsel.

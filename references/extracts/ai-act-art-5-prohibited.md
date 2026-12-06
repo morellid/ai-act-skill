@@ -79,6 +79,6 @@ Non-compliance with the prohibitions in Article 5 is subject to the **highest ti
 
 > **Do not read this as a blanket safeguards exception.** Safeguards are relevant **only** to limb (ii). A system whose intended purpose is generating such material is prohibited irrespective of the safeguards attached to it.
 
-**Article 5(1b)** — manipulation that does **not increase the exposure of any depicted intimate parts** and does **not alter the nature of any depicted sexually explicit activities** does not constitute manipulation for the purposes of points (ba) and (bb).
+**Article 5(1b)** — manipulation that does **not increase the exposure of any depicted intimate parts** and does **not alter the nature of any depicted sexually explicit activities** does not constitute manipulation for the purposes of point **(ba) only**, not (bb).
 
-*Wording above is quoted from the OJ text of Reg. (EU) 2026/1744 as retrieved on 2026-08-09. Points (ba) and (bb) are quoted verbatim; Art. 5(1a) and 5(1b) are close paraphrases of the retrieved text — re-verify against the consolidated OJ before relying on their exact formulation.*
+*Source: [Reg. (EU) 2026/1744, Art. 1(7), English OJ p. 18](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=18). Summaries above checked 2026-12-06.*

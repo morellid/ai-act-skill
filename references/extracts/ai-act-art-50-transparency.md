@@ -5,7 +5,7 @@
 **Accessed**: 2026-04-25
 **Licence**: EU legislative text — public domain
 **Citation**: Regulation (EU) 2024/1689, Art. 50
-**Application**: **in force since 2 August 2026** — the general application date in Art. 113, first subparagraph (Art. 113(c) governs the Chapter III high-risk schedule, not Article 50). Article 50 was **not** deferred by Reg. (EU) 2026/1744 (Digital Omnibus on AI), which moved only the Chapter III high-risk dates. Single transitional relief: generative AI systems placed on the market or put into service before 2 August 2026 have until **2 December 2026** to comply with the Art. 50(2) marking and detection duty. See `digital-omnibus-ai-2026` and `ec-art50-transparency-guidelines` in `sources.yaml`.
+**Application**: Article 50 applies from 2 August 2026 (Art. 113, second paragraph). Providers of generative systems placed on the market before that date had until 2 December 2026 to comply with Art. 50(2) only. See [Art. 111(4) and the separate high-risk timetable](ai-act-art-111-113-application.md).
 
 ---
 

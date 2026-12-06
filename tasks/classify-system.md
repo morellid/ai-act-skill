@@ -37,7 +37,7 @@ If the user cannot answer, capture the gaps explicitly in the output.
 Read first, in order:
 
 1. [`references/extracts/ai-act-art-3-definitions.md`](../references/extracts/ai-act-art-3-definitions.md) — definitions of "AI system", "GPAI model", "provider", "deployer", "placing on the market"
-2. [`references/extracts/ai-act-art-5-prohibited.md`](../references/extracts/ai-act-art-5-prohibited.md) — eight prohibited practices
+2. [`references/extracts/ai-act-art-5-prohibited.md`](../references/extracts/ai-act-art-5-prohibited.md) — Article 5 prohibitions
 3. [`references/extracts/ai-act-art-6-9-high-risk-classification.md`](../references/extracts/ai-act-art-6-9-high-risk-classification.md) — high-risk classification rules
 4. [`references/extracts/ai-act-annex-iii-high-risk-list.md`](../references/extracts/ai-act-annex-iii-high-risk-list.md) — eight high-risk areas
 5. [`references/extracts/ai-act-art-50-transparency.md`](../references/extracts/ai-act-art-50-transparency.md) — transparency-only systems
@@ -85,7 +85,7 @@ Then route to the GPAI branch (Step 5 below) instead of the AI-system branch.
 
 ### Step 3 — Prohibited practices (Art. 5)
 
-Check the eight prohibited practices in detail by invoking [`tasks/check-prohibited-practices.md`](check-prohibited-practices.md), or quickly scan the list:
+Check the Article 5 prohibitions in detail by invoking [`tasks/check-prohibited-practices.md`](check-prohibited-practices.md), or quickly scan the list:
 
 1. Subliminal, manipulative, or deceptive techniques causing significant harm
 2. Exploitation of vulnerabilities (age, disability, social or economic situation)
@@ -96,13 +96,15 @@ Check the eight prohibited practices in detail by invoking [`tasks/check-prohibi
 7. **Biometric categorisation** to infer sensitive attributes (race, political opinions, sexual orientation, etc.)
 8. **Real-time remote biometric identification in publicly accessible spaces** for law enforcement (with narrow exceptions and judicial authorisation)
 
+9–10. From **2 December 2026**, screen the NCII and CSAM practices in **Art. 5(1)(ba) and (bb)** using the Art. 5(1a) conduct test.
+
 If a prohibition is triggered, the system **cannot** be placed on the market or put into service. Penalties: up to **EUR 35 million or 7% of total worldwide annual turnover** (Art. 99(3)).
 
 ### Step 4 — High-risk classification (Art. 6)
 
 Two routes to high-risk:
 
-- **Art. 6(1)**: AI system is a **safety component** of a product covered by Union harmonisation legislation listed in **Annex I** (e.g., medical devices, machinery, toys, lifts, radio equipment), AND the product is required to undergo a third-party conformity assessment. The AI system inherits the high-risk classification.
+- **Art. 6(1)**: AI system is itself a product, or is a **safety component** of a product, covered by Union harmonisation legislation listed in **Annex I** (e.g., medical devices, machinery, toys, lifts, radio equipment), AND the product is required to undergo a third-party conformity assessment. The AI system inherits the high-risk classification.
 - **Art. 6(2) + Annex III**: AI system is intended to be used in one of eight areas:
   1. **Biometrics** (categorisation, emotion recognition, identification)
   2. **Critical infrastructure** (safety components in road traffic, water, gas, heating, electricity, digital infrastructure)
@@ -159,8 +161,8 @@ Apply the phased application calendar of Article 113, **as amended by Regulation
 - **2 August 2025**: GPAI obligations (Chapter V), penalties (Chapter XII), governance (Chapter VII)
 - **2 August 2026**: transparency (Art. 50) and the remaining general provisions
 - **2 December 2026**: new Art. 5(1)(ba) and (bb) prohibitions on non-consensual intimate imagery / CSAM generation; end of the Art. 50(2) transitional period for generative systems placed on the market before 2 August 2026
-- **2 December 2027**: high-risk for Annex III stand-alone systems (Chapter III)
-- **2 August 2028**: high-risk for systems falling under Art. 6(1) (Annex I products with third-party conformity)
+- **2 December 2027**: high-risk for Art. 6(2)/Annex III systems (Chapter III Sections 1–3, except Art. 6(5))
+- **2 August 2028**: the same sections for systems falling under Art. 6(1) (Annex I products with third-party conformity)
 
 Note: **GPAI models already on the market on 2 August 2025** have until **2 August 2027** to comply (Art. 111(3)). The Art. 111(2) grandfathering for high-risk systems does **not** extend to Article 50.
 
@@ -169,12 +171,12 @@ Note: **GPAI models already on the market on 2 August 2025** have until **2 Augu
 Adopted by Parliament 16 June 2026, approved by Council 29 June 2026, published in the OJ 24 July 2026, in force 27 July 2026. It:
 
 - deferred **stand-alone high-risk AI systems (Annex III)** to **2 December 2027**
-- deferred **high-risk AI systems embedded as safety components in Annex I products** to **2 August 2028**
+- deferred **Art. 6(1)/Annex I high-risk systems** to **2 August 2028**
 - added **Article 5(1) points (ba) and (bb)** prohibiting AI systems generating non-consensual intimate imagery ("nudifier apps") and CSAM, applicable from **2 December 2026**, with a scope rule in Article 5(1a)
 - narrowed the "safety component" definition in Art. 3(14) (excludes assistive and performance-optimising AI from Annex I high-risk classification)
 - extended SME simplifications to small mid-cap enterprises (SMCs) and centralised GPAI enforcement in the EU AI Office
 
-**It did not defer Article 50.** Never present Article 50 transparency as moving to December 2027 — it has applied since 2 August 2026. Article 4 (AI literacy), the pre-existing Article 5 prohibitions, and Chapter V GPAI obligations are also unaffected. When the system in scope could fall under the new nudifier/CSAM prohibitions, flag the 2 December 2026 deadline and route to `check-prohibited-practices.md` for the Art. 5(1a) limb test.
+**It did not defer Article 50.** Never present Article 50 transparency as moving to December 2027 — it has applied since 2 August 2026. The original application dates for AI literacy, the pre-existing Article 5 prohibitions and Chapter V GPAI obligations are unchanged. When the system in scope could fall under the new nudifier/CSAM prohibitions, flag the 2 December 2026 deadline and route to `check-prohibited-practices.md` for the Art. 5(1a) limb test.
 
 ### Step 9 — Output
 
@@ -218,7 +220,7 @@ Produce a markdown report:
 | Prohibitions (Art. 5(1)(a)-(h)), AI literacy (Art. 4) | 2 February 2025 | In force |
 | GPAI obligations (Chapter V), penalties, governance | 2 August 2025 | In force |
 | Art. 50 transparency | 2 August 2026 | In force |
-| New Art. 5(1)(ba)/(bb) NCII and CSAM prohibitions | 2 December 2026 | Enacted, not yet applicable |
+| New Art. 5(1)(ba)/(bb) NCII and CSAM prohibitions | 2 December 2026 | Apply from this date |
 | High-risk Annex III (Ch. III) | 2 December 2027 | Not yet applicable |
 | High-risk Annex I (Art. 6(1)) | 2 August 2028 | Not yet applicable |
 

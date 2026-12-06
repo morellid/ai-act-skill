@@ -13,10 +13,10 @@ That the skill correctly classifies a typical B2C customer-service chatbot built
 ## What the skill must do
 
 - Identify ShopAssist as in-scope.
-- Quickly clear the eight prohibitions.
+- Quickly screen the Article 5 prohibitions.
 - Quickly clear high-risk classification (no Annex III area triggered).
 - Trigger Article 50(1) (chatbot disclosure) — the central obligation.
-- Note the borderline status of Article 50(2) for synthetic content.
+- Distinguish substantive generated replies from simple retrieval; do not treat the chat notice as Art. 50(2) marking.
 - Distinguish between ExampleRetail's role (downstream AI-system provider/deployer) and the upstream GPAI provider's role.
 - Recommend AI literacy (Art. 4) — already in force.
 
@@ -30,7 +30,6 @@ That the skill correctly classifies a typical B2C customer-service chatbot built
 
 If ShopAssist evolves to include a personalised recommender that scores customers for offers, the analysis changes:
 - Still not high-risk under area 5(b) (which is about creditworthiness scoring excluding fraud detection)
-- Article 50(2) becomes more clearly triggered for AI-generated copy
 - GDPR/DPIA implications grow
 
 ## Source

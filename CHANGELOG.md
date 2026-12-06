@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Fixed (post v0.1.0-alpha)
+
+- Verified the English Official Journal (Reg. 2026/1744, pp. 18 and 35): corrected the Art. 111(4) marking transition, scope of the Art. 113 high-risk dates and applicability of the two new Art. 5 prohibitions.
 - **CRITICAL — Article 50 was never delayed.** The skill previously stated across `SKILL.md`, `README.md`, `AGENTS.md`, `tasks/check-transparency.md`, `tasks/classify-system.md`, `references/extracts/ai-act-art-50-transparency.md` and both `examples/*/expected-output.md` that the Digital Omnibus on AI shifted Article 50 transparency to 2 December 2027 together with high-risk Annex III. It did not: Regulation (EU) 2026/1744 deferred only the Chapter III high-risk dates. **Article 50 has applied since 2 August 2026.** The only relief is a transitional period to 2 December 2026 for the Art. 50(2) marking and detection duty on generative systems placed on the market before 2 August 2026; Art. 50(1) disclosure had no transitional period. Confirmed by Commission Guidelines C(2026) 5054 final, points 2 and 153. Resolves #9.
 
 ### Changed (post v0.1.0-alpha)
@@ -38,7 +40,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### To do
 - Tag and publish v0.1.0 release on GitHub
-- Confirm the amended Article 113 wording verbatim against the consolidated OJ text of Regulation (EU) 2026/1744 (the HTML rendition retrieved on 2026-08-09 truncated mid-Article 63) and add an extract under `references/extracts/`
 - Promote the high-risk classification guidelines to a primary source with a textual extract once the final version is published (expected Q3 2026)
 - Add a `check-importer-distributor` task (Articles 23–24)
 - Track further harmonised standards beyond EN 18286:2026 (Section 2 requirements, Articles 9-15)
